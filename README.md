@@ -20,6 +20,8 @@
       Atmospheric Tracking of Agricultural Smoke and Haze. Joins live wind direction, crop-fire hotspots and Delhi AQI to forecast air quality, with an ML model and live dashboard.
       <br><br>
       <code>Python</code> <code>Open-Meteo</code> <code>ML</code>
+      <br>
+      <a href="https://github.com/Namishkaushik/Projects/tree/main/Project-5%20atash">View project</a>
     </td>
     <td width="50%" valign="top">
       <h4>🚗 Vulcan</h4>
@@ -27,7 +29,7 @@
       <br><br>
       <code>Python</code> <code>PostgreSQL</code> <code>Power BI</code>
       <br>
-      <a href="[add Vulcan folder link]">View project</a>
+      <a href="https://github.com/Namishkaushik/Projects/tree/main/Project-4%20Vulcan">View project</a>
     </td>
   </tr>
   <tr>
@@ -36,12 +38,16 @@
       KPI-driven sales dashboard built in Power BI and Excel.
       <br><br>
       <code>Power BI</code> <code>Excel</code> <code>PostgreSQL</code>
+      <br>
+      <a href="https://github.com/Namishkaushik/Projects/tree/main/Project-3%20SuperStore%20Sales%20dashboard">View project</a>
     </td>
     <td width="50%" valign="top">
       <h4>🚢 Titanic Streamlit Dashboard</h4>
-      Interactive survival analysis app, plus a Student Performance EDA.
+      Interactive survival analysis app built with Streamlit.
       <br><br>
       <code>Python</code> <code>Streamlit</code> <code>Pandas</code>
+      <br>
+      <a href="https://github.com/Namishkaushik/Projects/tree/main/Project-2%20Titanic%20data%20dashboard">View project</a>
     </td>
   </tr>
 </table>
