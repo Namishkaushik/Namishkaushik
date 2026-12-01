@@ -65,7 +65,7 @@
 
 ### 📫 Connect with Me
 <p align="center">
-📧 namish595@gmail.com 
+📧 kaushik.namish.ds@gmail.com 
 <br>
 💼 <a href="https://www.linkedin.com/in/namish-kaushik-a62aa2339" target="_blank">LinkedIn</a> 
 <br>
